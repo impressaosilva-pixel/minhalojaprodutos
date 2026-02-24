@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo - Sua Loja</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #27ae60;
+}
+
+button {
+    background-color: #25D366;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1ebe5d;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Catálogo de Produtos</h1>
+    <p>Peça agora pelo WhatsApp</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <img src="imagem1.jpg" alt="Produto 1">
+        <h3>Produto 1</h3>
+        <div class="price">R$ 100,00</div>
+        <a href="https://wa.me/5511941562893?text=Olá,%20tenho%20interesse%20no%20Produto%201" target="_blank">
+            <button>Comprar pelo WhatsApp</button>
+        </a>
+    </div>
+
+    <div class="card">
+        <img src="imagem2.jpg" alt="Produto 2">
+        <h3>Produto 2</h3>
+        <div class="price">R$ 150,00</div>
+        <a href="https://wa.me/5511941562893?text=Olá,%20tenho%20interesse%20no%20Produto%202" target="_blank">
+            <button>Comprar pelo WhatsApp</button>
+        </a>
+    </div>
+
+    <div class="card">
+        <img src="imagem3.jpg" alt="Produto 3">
+        <h3>Produto 3</h3>
+        <div class="price">R$ 200,00</div>
+        <a href="https://wa.me/5511941562893?text=Olá,%20tenho%20interesse%20no%20Produto%203" target="_blank">
+            <button>Comprar pelo WhatsApp</button>
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
